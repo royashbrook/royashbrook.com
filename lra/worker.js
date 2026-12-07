@@ -13,6 +13,7 @@ export const apps = {
   strum: 'https://strum.royashbrook.com',
   jailbirds: 'https://jailbirds.royashbrook.com',
   lanternkeep: 'https://lanternkeep.royashbrook.com',
+  td: 'https://td.royashbrook.com',
 };
 
 export const links = {
