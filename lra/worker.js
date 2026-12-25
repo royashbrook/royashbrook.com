@@ -5,15 +5,12 @@
 
 import { games } from '../src/data/games.js';
 
-// anything live that is not on /games gets its short link here. dash is the short name for clone dash.
+// anything live that is not on /games gets its short link here. dash is the short name for cube dash,
+// which is on /games under its own slug, clonedash.
 export const apps = {
   vamp: 'https://vamp.royashbrook.com',
   dash: 'https://clonedash.royashbrook.com',
-  clonedash: 'https://clonedash.royashbrook.com',
   strum: 'https://strum.royashbrook.com',
-  jailbirds: 'https://jailbirds.royashbrook.com',
-  lanternkeep: 'https://lanternkeep.royashbrook.com',
-  td: 'https://td.royashbrook.com',
 };
 
 export const links = {

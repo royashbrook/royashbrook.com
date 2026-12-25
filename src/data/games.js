@@ -62,6 +62,36 @@ export const games = [
     play: 'https://bloop.royashbrook.com',
     repo: 'https://github.com/royashbrook/bloop',
   },
+  {
+    name: 'jailbirds',
+    desc: 'be the warden of a little jail full of cartoon birds. walk them in, give them shirts, feed them.',
+    play: 'https://jailbirds.royashbrook.com',
+    repo: 'https://github.com/royashbrook/jailbirds',
+  },
+  {
+    name: 'lantern keep',
+    desc: 'a turn based squad game for kids. lead a little paper band from town to town and light the lanterns again.',
+    play: 'https://lanternkeep.royashbrook.com',
+    repo: 'https://github.com/royashbrook/lanternkeep',
+  },
+  {
+    name: 'shoo crew',
+    desc: 'a gentle tower defense. build friendly towers to shoo cute critters away from your snacks.',
+    play: 'https://td.royashbrook.com',
+    repo: 'https://github.com/royashbrook/td',
+  },
+  {
+    name: 'cube dash',
+    desc: 'a one-button platformer with a level editor.',
+    play: 'https://clonedash.royashbrook.com',
+    repo: 'https://github.com/royashbrook/clonedash',
+  },
+  {
+    name: 'little squares',
+    desc: 'colour by number for kids. make a puzzle from your own photo, right on the device.',
+    play: 'https://littlesquares.royashbrook.com',
+    repo: 'https://github.com/royashbrook/littlesquares',
+  },
 ];
 
 // the link types in display order, for the card meta + llms.txt.
